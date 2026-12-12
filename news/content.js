@@ -6,8 +6,8 @@
 const CONTENT = {
   "cover": {
     "title": "교회소식",
-    "date": "2026. 12. 6",
-    "issue": "제35권 49호",
+    "date": "2026. 12. 13",
+    "issue": "제35권 50호",
     "verse": "항상 기뻐하라 쉬지 말고 기도하라 범사에 감사하라 — 살전 5:16-18",
     "theme": "light",
     "photo": ""
@@ -27,26 +27,26 @@ const CONTENT = {
     }
   ],
   "today": {
-    "meta": "2026. 11. 29",
+    "meta": "",
     "rows": [
       {
         "label": "금일 말씀",
-        "value": "신충호 목사(익산)",
+        "value": "이상연 목사",
         "note": ""
       },
       {
         "label": "금일 찬양",
-        "value": "성가",
-        "note": "내 삶의 주인"
+        "value": "성가곡",
+        "note": "예수로 나의 구주 사고"
       },
       {
         "label": "외부 설교",
-        "value": "이상연 목사(대전북부)",
+        "value": "최병관 목사(완도)",
         "note": ""
       },
       {
         "label": "외부 설교",
-        "value": "",
+        "value": "김규동 전도사(서울도봉)",
         "note": ""
       }
     ]
@@ -60,21 +60,21 @@ const CONTENT = {
     "verses": [
       {
         "label": "지난주",
-        "topic": "인생에 대하여",
-        "ref": "시편 90:10",
-        "text": "우리의 년수가 칠십이요 강건하면 팔십이라도 그 년수의 자랑은 수고와 슬픔뿐이요 신속히 가니 우리가 날아가나이다"
-      },
-      {
-        "label": "이번주",
         "ref": "시편 144:3~4",
         "text": "여호와여 사람이 무엇이관대 주께서 저를 알아주시며 인생이 무엇이관대 저를 생각하시나이까 사람은 헛것 같고 그의 날은 지나가는 그림자 같으니이다",
         "topic": "인생에 대하여"
       },
       {
-        "label": "다음주",
+        "label": "이번주",
         "topic": "인생에 대하여",
         "ref": "전도서 5:15~16",
         "text": "저가 모태에서 벌거벗고 나왔은즉 그 나온대로 돌아가고 수고하여 얻은 것을 아무것도 손에 가지고 가지 못하리니 이것도 폐단이라 어떻게 왔든지 그대로 가리니 바람을 잡으려는 수고가 저에게 무엇이 유익하랴"
+      },
+      {
+        "label": "다음주",
+        "topic": "인생에 대하여",
+        "ref": "야고보서 4:14",
+        "text": "내일 일을 너희가 알지 못하는도다 너희 생명이 무엇이뇨 너희는 잠간 보이다가 없어지는 안개니라"
       }
     ],
     "openTab": 1
@@ -187,43 +187,6 @@ const CONTENT = {
   "serving": {
     "weeks": [
       {
-        "label": "12월 6일",
-        "rows": [
-          [
-            "현관 안내 (1층) 형제",
-            "42구역 형제"
-          ],
-          [
-            "현관 안내 (1층) 자매",
-            "42구역 자매"
-          ],
-          [
-            "대강당 자리 안내",
-            "김한b, 채수효b"
-          ],
-          [
-            "대강당 자리 안내",
-            "김명숙s, 김행화s"
-          ],
-          [
-            "식사 당번",
-            "10조"
-          ],
-          [
-            "설거지 (청년회)",
-            "3조"
-          ],
-          [
-            "배식·청소 (봉사회)",
-            "11, 12구역"
-          ],
-          [
-            "주일 암송",
-            "심현욱b"
-          ]
-        ]
-      },
-      {
         "label": "12월 13일",
         "rows": [
           [
@@ -296,6 +259,43 @@ const CONTENT = {
             "심현욱b"
           ]
         ]
+      },
+      {
+        "label": "12월 27일",
+        "rows": [
+          [
+            "현관 안내 (1층) 형제",
+            "12구역 형제"
+          ],
+          [
+            "현관 안내 (1층) 자매",
+            "12구역 자매"
+          ],
+          [
+            "대강당 자리 안내",
+            "김한b, 채수효b"
+          ],
+          [
+            "대강당 자리 안내",
+            "김명숙s, 김행화s"
+          ],
+          [
+            "식사 당번",
+            "3조"
+          ],
+          [
+            "설거지 (청년회)",
+            "6조"
+          ],
+          [
+            "배식·청소 (봉사회)",
+            "11, 12구역"
+          ],
+          [
+            "주일 암송",
+            "심현욱b"
+          ]
+        ]
       }
     ],
     "quote": "“누가 봉사하려면 하나님의 공급하시는 힘으로 하는 것 같이 하라”",
@@ -322,10 +322,6 @@ const CONTENT = {
       "title": "전국 교회 전도집회",
       "groups": [
         {
-          "when": "12. 7(월) ~ 12. 13(주일)",
-          "churches": "거창"
-        },
-        {
           "when": "12. 14(월) ~ 12. 20(주일)",
           "churches": "원주, 함평"
         }
@@ -338,46 +334,46 @@ const CONTENT = {
     "photoCaption": "8월 첫째 주 구역모임",
     "items": [
       {
-        "date": "12. 6",
+        "date": "12. 13",
         "category": "",
-        "title": "새신자부모임",
-        "body": "일  시 : 12월 6일(주일) 오전 9시  /  장  소 : 봉사회실"
+        "title": "새신자부모임과 새신자부 수료식",
+        "body": "일  시 : 12월 13일(주일) 오전 9시  /  장  소 : 봉사회실\n\n새신자부 수료식은 봉사회실에서 진행합니다."
       },
       {
-        "date": "12. 6",
+        "date": "12. 13",
         "category": "",
-        "title": "전체 임원모임",
-        "body": "일  시 : 12월 6일(주일) 오후 1시 30분  /  장  소 : 대강당"
+        "title": "교구모임",
+        "body": "일  시 : 12월 13일(주일) 오후 1시 30분\n\n1교구 : 중강당  /  2교구 : 은장회실\n3교구 : 소강당  /  4교구 : 대강당"
       },
       {
-        "date": "12. 6",
+        "date": "12. 15",
         "category": "",
-        "title": "상담인 모임",
-        "body": "일  시 : 12월 6일(주일) 오후 5시  /  장  소 : 봉사회실"
+        "title": "조모임",
+        "body": "일  시 : 12. 15(화) 오전 10시\n\n12조 : 박연지s 내흥동 한라비발디 센트로 101/105 (김e)\n22조 : 정하나s 지곡동 호수공원 아이파크 107/1001\n32조 : 이수진s 구암동 디오션루체 105/1202 (최p)\n42조 : 최정숙s 산북동 코오롱아파트 102/108 (담임p)\n"
       },
       {
-        "date": "12. 8",
+        "date": "12. 15",
         "category": "",
-        "title": "구역모임",
-        "body": "일  시 : 12. 8(화) 오후 7시 30분\n11구역 : 이성재b 미룡동 금광베네스타 101/1804(김e)\n21구역 : 이점봉b 미장동 휴먼시아 112/1403(담임p)\n31구역 : 신희섭b 조촌동 삼성아파트 2/508(최p)\n41구역 : 정진배b 소룡동 해강솔비앙아파트 201/904"
+        "title": "봉사회 월례회",
+        "body": "일  시 : 12. 15(화) 오후 7시 30분  /  장  소 : 대강당"
       },
       {
-        "date": "12. 10",
+        "date": "12. 17",
         "category": "",
-        "title": "구역모임",
-        "body": "일  시 : 12. 10(목) 오후 7시 30분\n12구역 : 서도현b 대야면 남흥길 39\n22구역 : 박철규b 나운동 동신아파트 101/1501(김e)\n32구역 : 고석진d 조촌동 현대아파트 104/208(담임p)\n42구역 : 김병훈b 죽성동 26-4번지(최p)\n\n"
+        "title": "조모임",
+        "body": "일  시 : 12. 17(목) 오전 10시\n\n13조 : 황영숙s 옥산면 남내안길 48 (담임p)\n23조 : 전연숙s 서수송 2길 32번지 (김e)\n33조 : 김말숙s 대명동 메트로타워 2차 202/2401\n43조 : 김난님d 창성동 주공아파트 106/1105 (최p)\n\n"
       },
       {
-        "date": "12. 11",
+        "date": "12. 18",
         "category": "",
-        "title": "구역모임",
-        "body": "일  시 : 12. 11(금) 오후 7시 30분\n13구역 : 노희종b 나운동 한울아파트 102/303(김e)\n23구역 : 이한기b 수송동 제일아파트 101/1503\n33구역 : 김한b 궁포1로 79, 더샵 404/605(담임p)\n43구역 : 교회당 봉사회실(최p)\n"
+        "title": "조모임",
+        "body": "일  시 : 12월 18일(금) 오전 10시\n\n11조 : 박미정d 미룡동 금광베네스타 101/1804\n21조 : 조옥희s 조촌동 이편한세상 105/2104 (담임p)\n31조 : 오순현s 월명로 45, 힐스테이트아파트 104/401 (최p)\n41조 : 이라희s 옥산면 외류1길 (김e)"
       },
       {
-        "date": "발행",
+        "date": "12. 13",
         "category": "",
-        "title": "생명의빛 발행",
-        "body": "11월호 생명의빛이 발행되었습니다. 정기구독하시는 형제자매께서는 1층 로비에서 수령하여 가시기 바랍니다."
+        "title": "익산권 찬양대 모임",
+        "body": " - 일  시 : 12월 13일(주일) 오후 2시 ~ 5시  /  장  소 : 익산교회당\n\n출발시간 : 12월 13일(주일) 오후 1시 20분 "
       },
       {
         "date": "정기구독",
@@ -402,12 +398,6 @@ const CONTENT = {
         "category": "",
         "title": "기부금 영수증 발급",
         "body": "올해에도 작년과 동일하게 전자 기부금 영수증을 발행합니다. \n기부금 영수증을 발급받기 원하시는(기존에 발급받으셨던 분도 포함) 형제자매께서는 1월 5일까지 사무실에 신청해 주시기 바랍니다. \n구두나 유선상으로 신청하시면 혼선이 있을 수 있으니, 문자나 사무실      에 직접 신청 부탁드립니다."
-      },
-      {
-        "date": "성도근황",
-        "category": "",
-        "title": "이사",
-        "body": "22구역 박성관b(이혜미s) 미장동 풍경채 108/1305 - 광주에서 이사 오심"
       }
     ],
     "cellGroups": [
@@ -750,85 +740,12 @@ const CONTENT = {
       },
       {
         "show": true,
-        "title": "봉사회 야외교제",
-        "date": "2026. 11. 28",
-        "note": "",
-        "photos": [
-          "images/gmx012ch0755.webp",
-          "images/gmx012ci349i.webp",
-          "images/gmx012cnk1hd.webp",
-          "images/gmx012cqn4z8.webp",
-          "images/gmx012cwc7kp.webp",
-          "images/gmx012czm3yl.webp"
-        ]
-      },
-      {
-        "show": true,
-        "title": "12구역 집회",
-        "date": "2026. 11. 16 ~ 11. 20",
-        "note": "",
-        "photos": [
-          "images/gmwykia3y33b.webp",
-          "images/gmwykia4y5ft.webp",
-          "images/gmwykia6229g.webp",
-          "images/gmwykia75477.webp",
-          "images/gmwykia7x4lw.webp",
-          "images/gmwykia9w30m.webp",
-          "images/gmwykiabo5o2.webp",
-          "images/gmwykiaf23rm.webp",
-          "images/gmwykigo64yl.webp",
-          "images/gmwykigoz1mq.webp",
-          "images/gmwykigpq33o.webp",
-          "images/gmwykigqjxw.webp"
-        ]
-      },
-      {
-        "show": true,
         "title": "새신자부 ",
         "date": "",
         "note": "",
         "photos": [
           "images/gmwyk5wbf74g.webp",
           "images/gmwyk5wfa7dh.webp"
-        ]
-      },
-      {
-        "show": true,
-        "title": "11월 조모임",
-        "date": "2026. 11. 17 / 19 /20",
-        "note": "",
-        "photos": [
-          "images/gmwod8mng6xh.webp",
-          "images/gmwod8mpt5im.webp",
-          "images/gmwod8mrf6ux.webp",
-          "images/gmwod8msv7hz.webp",
-          "images/gmwod8muc42q.webp",
-          "images/gmwod8mw44w4.webp",
-          "images/gmwon317u1x0.webp",
-          "images/gmwykg4ht1nj.webp",
-          "images/gmwykg4j6461.webp",
-          "images/gmwykg4l26x0.webp",
-          "images/gmwykg4nv6fn.webp"
-        ]
-      },
-      {
-        "show": true,
-        "title": "11월 구역모임",
-        "date": "2026. 11. 5 / 6",
-        "note": "",
-        "photos": [
-          "images/gmw5nq8b85l7.webp",
-          "images/gmw5nq8d15wr.webp",
-          "images/gmw5nq8fi7g5.webp",
-          "images/gmw5nq8he4b0.webp",
-          "images/gmw5nq8j42pp.webp",
-          "images/gmw5nq8kuso.webp",
-          "images/gmw5nq8mr3rx.webp",
-          "images/gmw5nq8o9q1.webp",
-          "images/gmw5nq8pvzi.webp",
-          "images/gmw5nq8ri3pi.webp",
-          "images/gmw5nq8t43a9.webp",
-          "images/gmw5nq8vs3kr.webp"
         ]
       },
       {
@@ -862,45 +779,42 @@ const CONTENT = {
       },
       {
         "show": true,
-        "title": "심방",
+        "title": "12월 심방",
         "date": "",
         "note": "",
         "photos": [
-          "images/gmup5mt8f6q6.webp",
-          "images/gmup5mzbb47i.webp",
-          "images/gmup5mze11by.webp",
-          "images/gmut2y6212wb.webp",
-          "images/gmut2y6483dz.webp",
-          "images/gmut2yqw8fp.webp",
-          "images/gmv1me8kl6cy.webp",
-          "images/gmvbr1wdxi9.webp",
-          "images/gmvbr1wft636.webp",
-          "images/gmvlrdz7b2qt.webp",
-          "images/gmvlrdz9l50a.webp",
-          "images/gmvlrdzcy3rn.webp",
-          "images/gmvlrdzeo4oi.webp",
-          "images/gmvlrdzhh3p4.webp",
-          "images/gmwg1j3gn1uw.webp",
-          "images/gmwg1j3i947h.webp",
-          "images/gmwg1j3kr1o0.webp",
-          "images/gmwodhdtr3dg.webp",
-          "images/gmwodhduj76n.webp",
-          "images/gmwyk516z6bq.webp"
+          "images/gmxjo713w6gw.webp",
+          "images/gmxjo715q52k.webp",
+          "images/gmxjo71703rx.webp",
+          "images/gmxjo718e54p.webp",
+          "images/gmxjo719o5b6.webp",
+          "images/gmxjo71bc12a.webp",
+          "images/gmxjo71cy1pm.webp",
+          "images/gmxjo71fp3s9.webp",
+          "images/gmxjo71h3163.webp",
+          "images/gmxjo71im3b9.webp",
+          "images/gmxjo71ke2ne.webp"
         ]
       },
       {
-        "show": false,
-        "title": "영유아모임",
-        "date": "2026. 9. 22",
+        "show": true,
+        "title": "12월 구역모임",
+        "date": "2026. 12. 8 ~ 11",
         "note": "",
-        "photos": []
-      },
-      {
-        "show": false,
-        "title": "2026년 추계수양회",
-        "date": "2026. 9. 17 ~ 20",
-        "note": "",
-        "photos": []
+        "photos": [
+          "images/gmxjoa93y7gm.webp",
+          "images/gmxjoa94s1ab.webp",
+          "images/gmxjoa96lgu.webp",
+          "images/gmxjoa9823u4.webp",
+          "images/gmxjoa99yak.webp",
+          "images/gmxjoa9cf3.webp",
+          "images/gmxjoa9ex5hn.webp",
+          "images/gmxjoa9gp6vh.webp",
+          "images/gmxjoa9iw63g.webp",
+          "images/gmxjoa9lo25y.webp",
+          "images/gmxjoa9oq69j.webp",
+          "images/gmxjp6pjp7ow.webp"
+        ]
       },
       {
         "show": false,
@@ -1263,7 +1177,7 @@ const CONTENT = {
         "badge": "동계수련회",
         "photo": "",
         "title": "성인 동계수련회",
-        "subtitle": "1) 회비 \n  - 성인, 청년 40,000원 / 은빛장년회, 대학생, 중고등부 30,000원 / 초등 20,000원 \n\n 2) 접수 방법과 사전 접수 마감일\n  - 봉사회, 어머니회, 은빛장년회, 초등부 : 구역에 접수, 12월 16일(수) 접수 마감\n",
+        "subtitle": "1) 회비 \n  - 성인, 청년 40,000원 / 은빛장년회, 대학생, 중고등부 30,000원 / 초등 20,000원 \n\n 2) 접수 방법과 사전 접수 마감일\n  - 봉사회, 어머니회, 은빛장년회, 초등부 : 구역에 접수, 12월 16일(수) 접수 마감\n\n3) 환불 \n  - 현장 환불은 없으며, 아래의 일자에 맞춰 사무실에 환불을 신청하여 주시기 바랍니다. \n  - 성인, 청년, 대학생, 은빛장년회, 초등부 : 12월 28일(월)까지\n  - 중고등부 : 1월 5일(화)까지\n",
         "when": "12. 31(목) ~ 1. 2(토)",
         "where": "익산교회당",
         "speaker": ""
@@ -1272,7 +1186,7 @@ const CONTENT = {
         "badge": "동계수련회",
         "photo": "",
         "title": "청년회 동계수련회",
-        "subtitle": "1) 회비 \n  - 성인, 청년 40,000원 / 은빛장년회, 대학생, 중고등부 30,000원 / 초등 20,000원 \n\n 2) 접수 방법과 사전 접수 마감일\n  - 청년회 : 청년회에 접수, 12월 10일(목) 접수 마감\n\n 3) 장소\n   - 청년 : 믿음관 / 대학생 : 소망관",
+        "subtitle": "1) 회비 \n  - 성인, 청년 40,000원 / 은빛장년회, 대학생, 중고등부 30,000원 / 초등 20,000원 \n\n 2) 접수 방법과 사전 접수 마감일\n  - 청년회 : 청년회에 접수, 12월 10일(목) 접수 마감\n\n 3) 장소\n   - 청년 : 믿음관 / 대학생 : 소망관\n\n4) 환불 \n  - 현장 환불은 없으며, 아래의 일자에 맞춰 사무실에 환불을 신청하여 주시기 바랍니다. \n  - 성인, 청년, 대학생, 은빛장년회, 초등부 : 12월 28일(월)까지",
         "when": "12. 31(목) ~ 1. 2(토)",
         "where": "갈릴리수양관",
         "speaker": ""
@@ -1281,7 +1195,7 @@ const CONTENT = {
         "badge": "동계수련회",
         "photo": "",
         "title": "중고등부 동계수련회",
-        "subtitle": "1) 회비 \n  - 성인, 청년 40,000원 / 은빛장년회, 대학생, 중고등부 30,000원 / 초등 20,000원 \n\n 2) 접수 방법과 사전 접수 마감일\n  - 중고등부 : 중고등부에 접수, 12월 23일(수) 접수 마감\n\n 3) 대상 : 2027년 기준 중학교 1학년 ~ 고등학교 3학년",
+        "subtitle": "1) 회비 \n  - 성인, 청년 40,000원 / 은빛장년회, 대학생, 중고등부 30,000원 / 초등 20,000원 \n\n 2) 접수 방법과 사전 접수 마감일\n  - 중고등부 : 중고등부에 접수, 12월 23일(수) 접수 마감\n\n 3) 대상 : 2027년 기준 중학교 1학년 ~ 고등학교 3학년\n\n4) 환불 \n  - 현장 환불은 없으며, 아래의 일자에 맞춰 사무실에 환불을 신청하여 주시기 바랍니다. \n  - 중고등부 : 1월 5일(화)까지\n",
         "when": "1. 8(금) ~ 1. 10(주일)",
         "where": "갈릴리수양관",
         "speaker": ""
@@ -1305,6 +1219,6 @@ const CONTENT = {
         "speaker": ""
       }
     ],
-    "note": "12/01 ~ 12/08\t 필리핀 세부\t 이성운a(광양)\n12/01 ~ 12/08\t 필리핀 발렌수엘라\t 최희원(세종)\n12/02 ~ 12/12\t 아르헨티나\t 신용철(서울중앙)\n12/03 ~ 12/14\t 스페인 마드리드\t 홍정현(수원)\n12/06 ~ 12/15\t 캄보디아 프놈펜\t 박호경(광명)\n12/06 ~ 12/14\t 필리핀 탄자\t 박민호(고양)\n12/07 ~ 12/14\t 필리핀 우밍간\t 박수휘, 김태일(양주)\n12/07 ~ 12/15\t 필리핀 따나우안\t 김명현(오산)\n12/08 ~ 12/16\t 네팔 카투만두\t 소관섭, 공성수(목포)\n12/08 ~ 12/15\t 미얀마 떼떼구\t 방양환(이천)\n12/08 ~ 12/15\t 미얀마 아웅민\t 김현동(서울영등포)\n12/09 ~ 12/18\t 호주 시드니\t 이상민(광주)\n12/10 ~ 12/14\t 홍콩\t 이요한(서울중앙)\n12/16 ~ 12/24\t 미국 하와이\t 신용철(서울중앙)\n12/16 ~ 12/23\t 미국 시애틀\t 서도석(전주)\n12/21 ~ 12/28\t 미얀마 양곤\t 김도현(성남)\n12/22 ~ 12/29\t 루마니아 비스트리차\t 신창훈(서울강북)\n12/25 ~ 01/07\t 코스타리카 과삘레스\t 오성용(인천서부)\n12/28 ~ 01/06\t 독일 도르트문트\t 이영민(서울중랑)\n"
+    "note": "12/09 ~ 12/18\t 호주 시드니\t 이상민(광주)\n12/10 ~ 12/14\t 홍콩\t 이요한(서울중앙)\n12/16 ~ 12/24\t 미국 하와이\t 신용철(서울중앙)\n12/16 ~ 12/23\t 미국 시애틀\t 서도석(전주)\n12/21 ~ 12/28\t 미얀마 양곤\t 김도현(성남)\n12/22 ~ 12/29\t 루마니아 비스트리차\t 신창훈(서울강북)\n12/25 ~ 01/07\t 코스타리카 과삘레스\t 오성용(인천서부)\n12/28 ~ 01/06\t 독일 도르트문트\t 이영민(서울중랑)\n"
   }
 };
